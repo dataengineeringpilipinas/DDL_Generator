@@ -1,4 +1,4 @@
-I am just fucking sick of creating scripts based on the dialect. So here's a generator. Feel free to test and send me a
+Here's a generator. Feel free to test and send me a
 message for feedback :)
 
 A standalone Python Tkinter application that lets you **upload a CSV**, choose an SQL dialect, and generate SQL scripts:
